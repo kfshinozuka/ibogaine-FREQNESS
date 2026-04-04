@@ -1,0 +1,1 @@
+This repository contains the code for simulating network topographies with FREQ-NESS based on fitted parameters from a neural field model. The input is an NFTsim configuration file.
