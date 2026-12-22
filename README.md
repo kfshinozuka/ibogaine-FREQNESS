@@ -33,10 +33,3 @@ The `clusters` command defaults to 5,000 permutations. Use `--permutations 10000
 
 The additional scripts in `analysis/` and `modeling/` use study-specific inputs under `Data/` and `Results/`. Their dependencies vary by script and include MATLAB, FieldTrip, BrainTrak, NFTsim, fsaverage, MNE, Matplotlib, openpyxl and the R packages dplyr and readr. These inputs and external tools are not bundled.
 
-## Interpretation
-
-Posterior bias is mean signed network activation over posterior sensors minus the corresponding anterior mean. Posterior shift is the follow-up bias minus baseline bias. Each map is L2-normalized separately before subtraction. The contrast itself is in its original units. Component orientation and component identity are distinct issues. The largest-absolute-loading convention fixes polarity for a given map but does not establish that the leading component represents the same network across visits.
-
-Prominence is 100 times the largest generalized eigenvalue divided by the sum of the generalized eigenvalues. It is a relative share of the generalized eigenspectrum. Clinical improvement is baseline minus follow-up, so a positive score indicates fewer symptoms.
-
-Cross-cohort comparisons are observational. Acquisition, recruitment and clinical characteristics differ by study. Adjusting for demographics cannot separate study effects from group effects. The BEST analysis uses baseline EEG only.
